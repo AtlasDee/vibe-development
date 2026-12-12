@@ -28,10 +28,22 @@ PRD（vibe-designing 产出）
 - **SQLite 单机单实例**：需求超出时把问题交给用户，不自行换库或加中间件。
 - **后端、前端只交代码**；测试代码与技术测试报告归 qa。
 - **自己定的默认值标 🔶、要用户答的标 🔵**，在回复末尾汇总。
+- **先查后写**：写新模块、做外部集成、加依赖前，先查业务仓库、团队栈和成熟开源方案，过技术栈、许可、漏洞三道门槛，再决定采用、扩展还是自研；结论写进技术方案的选型调研记录。
 
 ## 安装
 
 把 `*.skill`（ZIP）解压到 `~/.claude/skills/` 下，每个技能一个目录。
+
+## 可选增强
+
+选型调研时可以多用下面几条渠道。都是可选的：技能里规则齐全，不装也能用；装了只是查得更全。技能不会替你安装，安装方法见总入口 `references/research-first.md` 第 2 节。
+
+| 名称 | 类型 | 用途 | 许可 |
+|---|---|---|---|
+| ECC `search-first`（affaan-m/everything-claude-code） | 第三方技能（只装这一个） | 先查后写的预检与决策流程 | MIT |
+| Agent-Reach（Panniantong/Agent-Reach） | 第三方技能 + CLI | 联网读取的补充渠道 | MIT |
+| Context7（upstash/context7） | MCP connector | 按版本查库文档 | MIT |
+| GitHub（官方 MCP 或 `gh` CLI） | connector | 搜仓库、搜代码 | — |
 
 ## 借鉴来源与许可
 
@@ -45,4 +57,6 @@ PRD（vibe-designing 产出）
 | vercel-labs/agent-skills | MIT |
 | vercel-labs/agent-browser | Apache-2.0 |
 | wshobson/agents | MIT |
+| affaan-m/everything-claude-code（search-first） | MIT |
+| mturac/skill-hunter（只借思路） | MIT |
 | obsidianmd/obsidian-skills（只调用） | MIT |
