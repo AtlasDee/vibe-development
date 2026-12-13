@@ -29,6 +29,8 @@ PRD（vibe-designing 产出）
 - **后端、前端只交代码**；测试代码与技术测试报告归 qa。
 - **自己定的默认值标 🔶、要用户答的标 🔵**，在回复末尾汇总。
 - **先查后写**：写新模块、做外部集成、加依赖前，先查业务仓库、团队栈和成熟开源方案，过技术栈、许可、漏洞三道门槛，再决定采用、扩展还是自研；结论写进技术方案的选型调研记录。
+- **安全与缺陷**：后端交付前按安全自检过一遍（数据归属、注入、密钥、限流、上传等）；修缺陷先写能复现的失败测试再修根因，复现测试留作回归。
+- **C 端契约兼容**：改 C 端接口先判兼容还是破坏，破坏性改动走「先加、再切、后删」，旧版 bundle 不被打坏。
 - **多 agent 分模块开发**：模块多、前后端都要做时，总入口当编排者，按模块切工作包：契约先冻结，可写文件不重叠，`openapi.json`、迁移链等共用文件只由编排者串行改；写代码、冷读审核、写测试分开派，状态写成「状态词 @证据层级」，循环到完成定义（含技术测试的提测准入）全部满足，改方案、改契约、推送部署前停下问用户。
 
 ## 安装
@@ -58,6 +60,6 @@ PRD（vibe-designing 产出）
 | vercel-labs/agent-skills | MIT |
 | vercel-labs/agent-browser | Apache-2.0 |
 | wshobson/agents | MIT |
-| affaan-m/everything-claude-code（search-first） | MIT |
+| affaan-m/ECC（原 everything-claude-code；search-first，以及安全审查、契约变更、修缺陷、代码审查、防放宽测试的规则，只借思路） | MIT |
 | mturac/skill-hunter（只借思路） | MIT |
 | obsidianmd/obsidian-skills（只调用） | MIT |
