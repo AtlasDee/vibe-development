@@ -4,6 +4,7 @@ CLAUDE.md
 source.md
 log/
 ref/
+book/
 tools/__pycache__/
 .claude/
 .obsidian/
