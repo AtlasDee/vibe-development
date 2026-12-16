@@ -66,6 +66,7 @@ PRD（vibe-designing 产出）
 | wondelai/skills（残留桩与吞异常、改已有功能、外部调用稳定性、幂等键、请求日志与迁移只加的规则；harness-audit 的 agent 工作环境体检与配置写法，只借思路） | MIT |
 | developertoolkit.ai（agent 工作环境的方法：放手程度、改动风险、判卷保护、PR 证据、并行隔离；只借方法、用自己的话写，并列为排查问题时查阅的资料） | 无开放许可，未搬用原文 |
 | github/spec-kit（覆盖表、收尾补漏、约定门禁的思路）、agents.md | MIT |
+| OpenCode 官方文档与源码（权限、只读子代理、停下前检查插件的写法） | MIT |
 | GitHub Copilot 文档（agent 开的 PR 的审批与钩子） | CC BY 4.0 |
 | Claude Code 官方文档与 Anthropic 工程博客、OpenAI Harness engineering 与 Codex 文档、martinfowler.com 的 Exploring Generative AI 系列、Addy Osmani、Simon Willison、humanlayer/12-factor-agents（agent 工作环境的方法论与问题排查，只借方法、用自己的话写） | 无开放许可或 CC BY-SA，未搬用原文 |
 | mturac/skill-hunter（只借思路） | MIT |
