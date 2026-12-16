@@ -33,6 +33,7 @@ PRD（vibe-designing 产出）
 - **改已有功能与线上稳定**：改已有模块先写特征测试钉住现状，结构与行为分开提交；交付前搜残留桩与吞异常；外部调用设超时、限并发、只重试安全的请求；C 端写接口带幂等键防重复提交；一次发版的迁移只做「加」。
 - **C 端契约兼容**：改 C 端接口先判兼容还是破坏，破坏性改动走「先加、再切、后删」，旧版 bundle 不被打坏。
 - **多 agent 分模块开发**：模块多、前后端都要做时，总入口当编排者，按模块切工作包：契约先冻结，可写文件不重叠，`openapi.json`、迁移链等共用文件只由编排者串行改；写代码、冷读审核、写测试分开派，状态写成「状态词 @证据层级」，循环到完成定义（含技术测试的提测准入）全部满足，改方案、改契约、推送部署前停下问用户。
+- **agent 工作环境随仓库走**：业务仓库根目录放 `AGENTS.md`（`CLAUDE.md` 只一行引入它）、一条命令跑完的检查脚本、Claude Code / Codex / OpenCode 的权限配置和停下前自动检查的钩子；测试与检查配置算判卷标准，改动要声明更严还是更松，放宽要用户同意；按改动内容定风险等级，只能往高报；先过体检再放手让 agent 无人值守。开发这层碰到问题，先查工具官方文档，再查 developertoolkit.ai。
 
 ## 安装
 
@@ -62,6 +63,10 @@ PRD（vibe-designing 产出）
 | vercel-labs/agent-browser | Apache-2.0 |
 | wshobson/agents | MIT |
 | affaan-m/ECC（原 everything-claude-code；search-first，以及安全审查、契约变更、修缺陷、代码审查、防放宽测试的规则，只借思路） | MIT |
-| wondelai/skills（残留桩与吞异常、改已有功能、外部调用稳定性、幂等键、请求日志与迁移只加的规则，只借思路） | MIT |
+| wondelai/skills（残留桩与吞异常、改已有功能、外部调用稳定性、幂等键、请求日志与迁移只加的规则；harness-audit 的 agent 工作环境体检与配置写法，只借思路） | MIT |
+| developertoolkit.ai（agent 工作环境的方法：放手程度、改动风险、判卷保护、PR 证据、并行隔离；只借方法、用自己的话写，并列为排查问题时查阅的资料） | 无开放许可，未搬用原文 |
+| github/spec-kit（覆盖表、收尾补漏、约定门禁的思路）、agents.md | MIT |
+| GitHub Copilot 文档（agent 开的 PR 的审批与钩子） | CC BY 4.0 |
+| Claude Code 官方文档与 Anthropic 工程博客、OpenAI Harness engineering 与 Codex 文档、martinfowler.com 的 Exploring Generative AI 系列、Addy Osmani、Simon Willison、humanlayer/12-factor-agents（agent 工作环境的方法论与问题排查，只借方法、用自己的话写） | 无开放许可或 CC BY-SA，未搬用原文 |
 | mturac/skill-hunter（只借思路） | MIT |
 | obsidianmd/obsidian-skills（只调用） | MIT |
